@@ -1,5 +1,3 @@
-# KalaKal
-
 ## Visão Geral
 
 KalaKal é um aplicativo de smartphone desenvolvido com [Expo](https://expo.dev/) e [TypeScript](https://www.typescriptlang.org/). Nosso objetivo é fornecer uma experiência de usuário intuitiva e de alto desempenho, aproveitando as melhores práticas de desenvolvimento mobile moderno.
