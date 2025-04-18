@@ -67,6 +67,11 @@ KalaKal/
    # ou
    yarn install
    ```
+4. Crie o .env.local na raiz do projeto:
+```
+ GOOGLE_MAPS_API_KEY="sua-chave-api"
+```
+> É necessária uma chave de API para o funcionamento dos mapas. Veja a documentação do Google [aqui](https://developers.google.com/maps/documentation/javascript/get-api-key?hl=pt-br).
 
 3. Inicie o servidor de desenvolvimento:
    ```bash
@@ -76,6 +81,23 @@ KalaKal/
    ```
 
 4. Abra o aplicativo no emulador ou dispositivo físico seguindo as instruções no terminal.
+
+## Particularidades atuais
+Dada a nova arquitetura do React Native, algumas bibliotecas não estão mais funcionando em versões mais recentes pelo Expo GO.
+
+### Buildando o .APK localmente
+É preciso antes de tudo instalar o SDKs necessários do Android Studio tanto no Windows quanto no Linux.
+
+> ⚠️ No Expo atualmente só é possível buildar localmente arquivos ``.apk`` somente no Linux e MacOS. É possível configurar o WSL no Windows para realizar esse processo. É um processo bem chatinho mas caso queira realizá-lo sugiro ler esse [tutorial](https://dev.to/milic128/expo-build-with-windows-10n2).
+
+A build de desenvolvimento que pode ser buildada localmente com o comando ``pnpm build-dev``.
+
+Uma pasta ``/builds`` será criada com o ``.apk`` compilado, no qual deve ser instalado no dispositivo de testes. Também é possível utilizar um emulador.
+
+### Buildando o .APK na infraestrutura da EAS
+É possível realizar o build do ".apk" na nuvem da EAS, mas o plano grátis se tornou um pesadelo já que agora se há uma fila de tamanho variável antes de fato o processo de build ser iniciado.
+
+Está tudo documentado [aqui](https://docs.expo.dev/develop/development-builds/create-a-build/).
 
 ## Características do Projeto
 
@@ -94,21 +116,12 @@ KalaKal/
 
 ## Links Úteis
 
-- [[Documentação do Expo](https://docs.expo.dev/)](https://docs.expo.dev/)
-- [[Documentação do Expo Router](https://docs.expo.dev/routing/introduction/)](https://docs.expo.dev/routing/introduction/)
-- [[Documentação do TypeScript](https://www.typescriptlang.org/docs/)](https://www.typescriptlang.org/docs/)
-- [[Documentação do NativeWind](https://www.nativewind.dev/guides/getting-started)](https://www.nativewind.dev/guides/getting-started)
-- [[Documentação do Gluestack UI](https://gluestack.io/ui/docs/overview/introduction)](https://gluestack.io/ui/docs/overview/introduction)
-
-## Roadmap
-
-- [x] Configuração inicial do projeto
-- [x] Implementação da estrutura de navegação com Expo Router
-- [x] Configuração de autenticação
-- [ ] Desenvolvimento completo das funcionalidades de leishmaniose
-- [ ] Testes automatizados
-- [ ] Preparação para lançamento na App Store e Google Play
+- [Documentação do Expo](https://docs.expo.dev/)
+- [Documentação do Expo Router](https://docs.expo.dev/routing/introduction/)
+- [Documentação do TypeScript](https://www.typescriptlang.org/docs/)
+- [Documentação do NativeWind](https://www.nativewind.dev/guides/getting-started)
+- [Documentação do Gluestack UI](https://gluestack.io/ui/docs/overview/introduction)
 
 ## Licença
 
-Este projeto está licenciado sob a [[Licença MIT](https://claude.ai/chat/LICENSE)](./LICENSE).
+Este projeto está licenciado sob a [Licença MIT](./LICENSE).
